@@ -1,0 +1,8 @@
+name: RemoveLavaChicken
+version: 1.0.0
+main: xin.starsmc.removelavachicken.RemoveLavaChicken
+api-version: '1.21'
+folia-supported: true
+author: lithium1182
+description: Prevents chicken jockeys from dropping the Lava Chicken music disc
+website: https://www.starsmc.xin

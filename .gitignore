@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+out/
+
+# Logs / crash dumps
+*.log
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
